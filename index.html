@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spartan Race — Carrera de obstáculos</title>
+    <meta name="description"
+        content="Spartan Race es la carrera de obstáculos más grande del mundo. Descubrí los tipos de carrera, obstáculos icónicos y encontrá tu próximo desafío.">
+    <meta name="keywords"
+        content="spartan race, carrera de obstáculos, ocr, deporte, aventura, spartan sprint, spartan beast">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- header -->
+    <header>
+        <h1 id="logo">
+            <a href="index.html">
+                <img src="imgs/logo-spartan.png" alt="Logo Spartan Race">
+                SPARTAN RACE
+            </a>
+        </h1>
+        <nav id="menu" aria-label="menu principal">
+            <!-- menu responsive -->
+            <ul id="hamburguesa">
+                <li><a href="#menu"><img src="imgs/menu-abrir.png" alt="Abrir menú"></a></li>
+                <li><a href="#"><img src="imgs/menu-cerrar.png" alt="Cerrar menú"></a></li>
+            </ul>
+            <!-- fin menu responsive -->
+            <ul id="barra">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#sobre">Qué es</a></li>
+                <li><a href="#numeros">En números</a></li>
+                <li><a href="#obstaculos">Obstáculos</a></li>
+                <li><a href="#carreras">Carreras</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- hero -->
+        <section id="hero">
+            <figure>
+                <picture>
+                    <source media="(max-width: 556px)" srcset="imgs/hero-mobile.jpg">
+                    <source media="(max-width: 991px)" srcset="imgs/hero-tablet.jpg">
+                    <img src="imgs/hero-desktop.jpg" alt="Corredor cruzando un obstáculo de fuego en Spartan Race">
+                </picture>
+            </figure>
+            <div>
+                <h2>You'll know at the finish line</h2>
+                <p>Más que una carrera, una transformación</p>
+                <a href="#sobre">Descubrí más</a>
+            </div>
+            <picture>
+                <source media="(max-width: 556px)" srcset="imgs/deco-barro-01-mobile.png">
+                <source media="(max-width: 991px)" srcset="imgs/deco-barro-01-tablet.png">
+                <img src="imgs/deco-barro-01-desktop.png" alt="" class="deco" id="deco-hero">
+            </picture>
+        </section>
+
+        <!-- que es spartan -->
+        <section id="sobre" aria-label="Qué es Spartan Race">
+            <figure>
+                <picture>
+                    <source media="(max-width: 556px)" srcset="imgs/spartan-corredor-mobile.jpg">
+                    <source media="(max-width: 991px)" srcset="imgs/spartan-corredor-tablet.jpg">
+                    <img src="imgs/spartan-corredor-desktop.jpg"
+                        alt="Grupo de corredores cruzando barro en una Spartan Race">
+                </picture>
+            </figure>
+            <div>
+                <h2>¿Qué es Spartan Race?</h2>
+                <p>Spartan Race es la carrera de obstáculos más grande del mundo. Nacida en 2010 en una granja de
+                    Vermont, Estados Unidos, comenzó como un desafío para quienes buscaban algo más que una carrera
+                    convencional. Hoy se realiza en más de 45 países y convoca a millones de participantes cada año.</p>
+                <p>La filosofía Spartan se basa en superar los límites propios, tanto físicos como mentales. No importa
+                    si sos un atleta de élite o si es tu primera vez: cada carrera está diseñada para desafiarte y
+                    transformarte. Barro, fuego, agua helada y más de 30 obstáculos te esperan en cada edición.</p>
+                <p>Más que una competencia, Spartan Race es una comunidad global de personas que eligen lo difícil.
+                    Porque cuando cruzás esa línea de llegada, ya no sos la misma persona que largó.</p>
+            </div>
+        </section>
+
+        <!-- spartan en numeros -->
+        <section id="numeros" aria-label="Spartan en números">
+            <h2>Spartan en números</h2>
+            <ul>
+                <li>
+                    <img src="imgs/icono-corredores.svg" alt="Ícono de corredores">
+                    <p><strong>+1M</strong></p>
+                    <p>corredores por año</p>
+                    <p>Cada temporada, más de un millón de personas en todo el mundo se animan a cruzar la línea de
+                        largada y enfrentar el desafío Spartan.</p>
+                </li>
+                <li>
+                    <img src="imgs/icono-paises.svg" alt="Ícono de mapa mundial">
+                    <p><strong>45+</strong></p>
+                    <p>países en el mundo</p>
+                    <p>Desde Estados Unidos hasta Japón, pasando por Europa y América Latina, Spartan Race se corre en
+                        más de 45 países de los cinco continentes.</p>
+                </li>
+                <li>
+                    <img src="imgs/icono-obstaculos.svg" alt="Ícono de obstáculo">
+                    <p><strong>30+</strong></p>
+                    <p>obstáculos por carrera</p>
+                    <p>Cada carrera incluye más de 30 obstáculos diseñados para desafiar tu fuerza, agilidad,
+                        resistencia y fortaleza mental.</p>
+                </li>
+                <li>
+                    <img src="imgs/icono-anios.svg" alt="Ícono de calendario">
+                    <p><strong>2010</strong></p>
+                    <p>año de inicio</p>
+                    <p>Todo comenzó en una granja de Vermont con apenas 500 participantes. Hoy es el circuito de
+                        carreras de obstáculos más grande del planeta.</p>
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- obstaculos - carrusel -->
+        <section id="obstaculos" aria-label="Obstáculos icónicos">
+            <h2>Obstáculos icónicos</h2>
+            <div id="carrusel">
+                <div id="carrusel-contenedor">
+                    <article id="card1">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="imgs/obstaculo-spear-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="imgs/obstaculo-spear-tablet.jpg">
+                                <img src="imgs/obstaculo-spear-desktop.jpg"
+                                    alt="Participante lanzando una jabalina en el Spear Throw">
+                            </picture>
+                        </figure>
+                        <h3>Spear Throw</h3>
+                        <p>Lanzá la jabalina y acertá al blanco. Si fallás, 30 burpees de penitencia.</p>
+                    </article>
+                    <article id="card2">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="imgs/obstaculo-rope-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="imgs/obstaculo-rope-tablet.jpg">
+                                <img src="imgs/obstaculo-rope-desktop.jpg"
+                                    alt="Corredor escalando una cuerda en el Rope Climb">
+                            </picture>
+                        </figure>
+                        <h3>Rope Climb</h3>
+                        <p>Escalá una cuerda de 6 metros usando solo tu fuerza de agarre y piernas.</p>
+                    </article>
+                    <article id="card3">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="imgs/obstaculo-fire-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="imgs/obstaculo-fire-tablet.jpg">
+                                <img src="imgs/obstaculo-fire-desktop.jpg"
+                                    alt="Corredor saltando sobre fuego en el Fire Jump">
+                            </picture>
+                        </figure>
+                        <h3>Fire Jump</h3>
+                        <p>El salto final sobre las llamas antes de cruzar la línea de meta.</p>
+                    </article>
+                    <article id="card4">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="imgs/obstaculo-barbed-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="imgs/obstaculo-barbed-tablet.jpg">
+                                <img src="imgs/obstaculo-barbed-desktop.jpg"
+                                    alt="Participante arrastrándose bajo alambre de púas">
+                            </picture>
+                        </figure>
+                        <h3>Barbed Wire Crawl</h3>
+                        <p>Arrastrarte bajo alambre de púas por el barro. Puro instinto de supervivencia.</p>
+                    </article>
+                    <article id="card5">
+                        <figure>
+                            <picture>
+                                <source media="(max-width: 556px)" srcset="imgs/obstaculo-bucket-mobile.jpg">
+                                <source media="(max-width: 991px)" srcset="imgs/obstaculo-bucket-tablet.jpg">
+                                <img src="imgs/obstaculo-bucket-desktop.jpg"
+                                    alt="Corredor cargando un balde con piedras en el Bucket Carry">
+                            </picture>
+                        </figure>
+                        <h3>Bucket Carry</h3>
+                        <p>Cargá un balde lleno de piedras cuesta arriba y cuesta abajo sin parar.</p>
+                    </article>
+                </div>
+                <!-- puntitos del carrusel -->
+                <div id="carrusel-indicadores">
+                    <a href="#card1"></a>
+                    <a href="#card2"></a>
+                    <a href="#card3"></a>
+                    <a href="#card4"></a>
+                    <a href="#card5"></a>
+                </div>
+            </div>
+            <picture>
+                <source media="(max-width: 556px)" srcset="imgs/deco-barro-02-mobile.png">
+                <source media="(max-width: 991px)" srcset="imgs/deco-barro-02-tablet.png">
+                <img src="imgs/deco-barro-02-desktop.png" alt="" class="deco" id="deco-obstaculos">
+            </picture>
+        </section>
+
+        <!-- video -->
+        <section id="video" aria-label="Video de Spartan Race">
+            <h2>Sentí la experiencia</h2>
+            <div id="video-contenedor">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/PUEvexhhBU4?si=9Ez3CjZ7ejvaOoMd"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- tipos de carrera -->
+        <section id="carreras" aria-label="Tipos de carrera">
+            <h2>Elegí tu desafío</h2>
+            <ul>
+                <li id="carrera-sprint">
+                    <h3>Sprint</h3>
+                    <p>5K+ | 20 obstáculos</p>
+                    <p>Tu primer paso en el mundo Spartan. Rápida, intensa y adictiva.</p>
+                </li>
+                <li id="carrera-super">
+                    <h3>Super</h3>
+                    <p>10K+ | 25 obstáculos</p>
+                    <p>Subí la apuesta. Más distancia, más obstáculos, más resistencia.</p>
+                </li>
+                <li id="carrera-beast">
+                    <h3>Beast</h3>
+                    <p>21K+ | 30 obstáculos</p>
+                    <p>Media maratón con obstáculos. Acá se separan los valientes.</p>
+                </li>
+                <li id="carrera-ultra">
+                    <h3>Ultra</h3>
+                    <p>50K+ | 60 obstáculos</p>
+                    <p>Solo para los pocos. Maratón completa con el doble de obstáculos.</p>
+                </li>
+            </ul>
+            <a href="#popup">Más información</a>
+            <picture>
+                <source media="(max-width: 556px)" srcset="imgs/deco-huellas-02-mobile.png">
+                <source media="(max-width: 991px)" srcset="imgs/deco-huellas-02-tablet.png">
+                <img src="imgs/deco-huellas-02-desktop.png" alt="" class="deco" id="deco-contacto">
+            </picture>
+        </section>
+
+        <!-- contacto -->
+        <section id="contacto" aria-label="Contacto">
+            <h2>¿Te animás?</h2>
+            <p>Encontrá una carrera cerca tuyo y empezá tu transformación Spartan.</p>
+            <a href="#popup">Buscar carrera</a>
+        </section>
+
+        <!-- popup -->
+        <div id="popup">
+            <div id="popup-contenido">
+                <h2>¡Próximamente!</h2>
+                <p>Estamos preparando nuevas carreras en Argentina y Latinoamérica. Seguinos en redes para enterarte
+                    primero.</p>
+                <a href="#">Cerrar</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <h3>SPARTAN RACE</h3>
+        <nav aria-label="enlaces del pie">
+            <ul>
+                <li><a href="#sobre">Sobre nosotros</a></li>
+                <li><a href="#popup">FAQ</a></li>
+                <li><a href="#popup">Contacto</a></li>
+            </ul>
+        </nav>
+        <ul id="redes">
+            <li><a href="https://www.instagram.com/spartanrace/" target="_blank"><img src="imgs/icono-ig.svg"
+                        alt="Instagram de Spartan Race"></a></li>
+            <li><a href="https://www.youtube.com/user/SpartanRace" target="_blank"><img src="imgs/icono-yt.svg"
+                        alt="YouTube de Spartan Race"></a></li>
+            <li><a href="https://www.facebook.com/SpartanRace/" target="_blank"><img src="imgs/icono-fb.svg"
+                        alt="Facebook de Spartan Race"></a></li>
+        </ul>
+        <p>&copy; 2026 Spartan Race — Trabajo práctico Composición Digital</p>
+    </footer>
+
+</body>
+
+</html>

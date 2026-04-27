@@ -1,0 +1,1146 @@
+/* para celu */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #f0f0f0;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+/* secciones generales */
+section {
+    padding: 50px 16px;
+    position: relative;
+    z-index: 1;
+    scroll-margin-top: 70px;
+}
+
+section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.1rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 4px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+p {
+    font-size: 0.95rem;
+    line-height: 1.5rem;
+    color: #cccccc;
+    text-align: left;
+}
+
+/* header */
+header {
+    background-color: #d61d23;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 8px 10px;
+}
+
+#logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    color: #ffffff;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+#logo a {
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#logo img {
+    height: 30px;
+}
+
+/* navegacion */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    padding: 0.8rem;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+nav ul li a:hover {
+    background-color: #a11f24;
+}
+
+/* menu responsive */
+@media screen and (max-width: 556px) {
+
+    #hamburguesa {
+        position: absolute;
+        top: 4px;
+        right: 6px;
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #hamburguesa li {
+        list-style: none;
+    }
+
+    #hamburguesa li a {
+        padding: 0.3rem;
+    }
+
+    #hamburguesa li a img {
+        height: 20px;
+        width: 20px;
+    }
+
+    #hamburguesa li:last-child {
+        display: none;
+    }
+
+    #barra {
+        display: none;
+    }
+
+    #menu:target #barra {
+        display: flex;
+        flex-direction: column;
+        background-color: #0a0a0af0;
+        margin: 8px -11px;
+        margin-bottom: 0;
+        padding: 10px 10px;
+    }
+
+    #menu:target #hamburguesa li:last-child {
+        display: block;
+    }
+
+    #menu:target #hamburguesa li:first-child {
+        display: none;
+    }
+}
+
+/* fin menu responsive */
+
+/* hero */
+#hero {
+    background-color: #0a0a0a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 16px 80px 16px;
+    min-height: 50vh;
+    position: relative;
+    z-index: 6;
+    overflow: visible;
+}
+
+#hero figure {
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+#hero h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: #ffffff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+#hero p {
+    font-size: 0.95rem;
+    color: #b0b0b0;
+    padding: 8px 0;
+    text-align: center;
+}
+
+#hero a {
+    display: inline-block;
+    background-color: #d61d23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#hero a:hover {
+    background-color: #a11f24;
+    transform: scale(1.08);
+    box-shadow: 0 4px 15px rgba(214, 29, 35, 0.5);
+}
+
+/* que es spartan */
+#sobre {
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    z-index: 5;
+    overflow: visible;
+}
+
+#sobre h2 {
+    color: #1a1a1a;
+}
+
+#sobre p {
+    color: #333333;
+}
+
+#sobre figure {
+    border-radius: 10px;
+    overflow: hidden;
+    order: 2;
+}
+
+#sobre figure img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#sobre div {
+    order: 1;
+}
+
+/* spartan en numeros */
+#numeros {
+    background-color: #0d0d0d;
+    text-align: center;
+    z-index: 4;
+    background: linear-gradient(rgba(13, 13, 13, 0.25), rgba(13, 13, 13, 0.25)), url(imgs/deco-huellas.png) center / 400px no-repeat;
+
+    overflow: visible;
+}
+
+#numeros ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+#numeros ul li {
+    background-color: rgba(26, 26, 26, 0.9);
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 18px 14px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#numeros ul li:hover {
+    transform: translateY(-4px);
+    border-color: #d61d23;
+    box-shadow: 0 4px 12px rgba(214, 29, 35, 0.3);
+}
+
+#numeros ul li img {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 8px auto;
+}
+
+#numeros ul li strong {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: #d61d23;
+}
+
+#numeros ul li p {
+    padding: 2px 0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+}
+
+#numeros ul li p:last-child {
+    font-size: 0.8rem;
+    color: #999999;
+    padding-top: 4px;
+}
+
+/* franja roja entre numeros y obstaculos */
+#numeros::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: -5%;
+    width: 110%;
+    height: 16px;
+    background-color: #d61d23;
+    transform: rotate(-0.6deg);
+    z-index: 3;
+}
+
+/* obstaculos - carrusel */
+#obstaculos {
+    background-color: #2b2a2a;
+    z-index: 3;
+    overflow: visible;
+}
+
+#carrusel-contenedor {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 10px 0 16px 0;
+}
+
+#carrusel-contenedor::-webkit-scrollbar {
+    display: none;
+}
+
+#carrusel-contenedor article {
+    min-width: 85%;
+    scroll-snap-align: center;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #2a2a2a;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#carrusel-contenedor article:hover {
+    border-color: #d61d23;
+    box-shadow: 0 4px 12px rgba(214, 29, 35, 0.3);
+}
+
+#carrusel-contenedor article figure {
+    overflow: hidden;
+}
+
+#carrusel-contenedor article img {
+    object-fit: cover;
+    width: 100%;
+    transition: transform 0.4s ease;
+}
+
+#carrusel-contenedor article:hover img {
+    transform: scale(1.05);
+}
+
+#carrusel-contenedor article h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    color: #ffffff;
+    letter-spacing: 2px;
+    padding: 10px 14px 4px 14px;
+}
+
+#carrusel-contenedor article p {
+    padding: 4px 14px 14px 14px;
+    font-size: 0.85rem;
+}
+
+/* puntitos del carrusel */
+#carrusel-indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-top: 14px;
+}
+
+#carrusel-indicadores a {
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #555555;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#carrusel-indicadores a:hover {
+    background-color: #d61d23;
+    transform: scale(1.3);
+}
+
+/* video */
+#video {
+    background-color: #0d0d0d;
+    text-align: center;
+}
+
+#video-contenedor {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    padding-bottom: 225px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+#video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* tipos de carrera */
+#carreras {
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(rgba(245, 245, 245, 0.25), rgba(245, 245, 245, 0.25)), url(imgs/deco-barro-02.png) center bottom / 600px no-repeat;
+    background-color: #f5f5f5;
+    overflow: visible;
+    z-index: 3;
+}
+
+#carreras h2 {
+    color: #1a1a1a;
+}
+
+#carreras ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    border-left: 3px solid #d0d0d0;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#carreras ul li {
+    position: relative;
+    padding: 14px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    border: 3px solid #e0e0e0;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#carreras ul li:hover {
+    transform: translateX(6px);
+    border-color: #d61d23;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#carreras ul li::before {
+    content: "";
+    position: absolute;
+    left: -26px;
+    top: 20px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid #d61d23;
+    background-color: #f5f5f5;
+}
+
+#carrera-sprint::before {
+    background-color: #e8e8e8;
+}
+
+#carrera-super::before {
+    background-color: #3a8fd6;
+}
+
+#carrera-beast::before {
+    background-color: #d61d23;
+}
+
+#carrera-ultra::before {
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+}
+
+#carreras ul li h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+#carreras ul li p:first-of-type {
+    font-size: 0.85rem;
+    color: #d61d23;
+    font-weight: bold;
+}
+
+#carreras ul li p {
+    color: #555555;
+}
+
+#carreras>a {
+    display: inline-block;
+    background-color: #d61d23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#carreras>a:hover {
+    background-color: #a11f24;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(214, 29, 35, 0.4);
+}
+
+/* contacto */
+#contacto {
+    background-color: #2b2a2a;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    position: relative;
+    z-index: 2;
+    overflow: visible;
+}
+
+#contacto h2 {
+    color: #ffffff;
+    font-size: 2.6rem;
+}
+
+#contacto p {
+    color: #ffffff;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+#contacto a {
+    display: inline-block;
+    background-color: #d61d23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#contacto a:hover {
+    background-color: #a11f24;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(214, 29, 35, 0.5);
+}
+
+/* popup */
+#popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+}
+
+#popup:target {
+    display: flex;
+}
+
+#popup-contenido {
+    background-color: #1a1a1a;
+    padding: 30px 24px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 350px;
+    margin: 20px;
+    border: 2px solid #d61d23;
+}
+
+#popup-contenido h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+#popup-contenido p {
+    color: #cccccc;
+    text-align: center;
+    padding-bottom: 16px;
+    font-size: 0.9rem;
+}
+
+#popup-contenido a {
+    display: inline-block;
+    background-color: #d61d23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#popup-contenido a:hover {
+    background-color: #a11f24;
+    transform: scale(1.08);
+}
+
+/* footer */
+footer {
+    background-color: #0a0a0a;
+    padding: 30px 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+footer h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    color: #ffffff;
+    letter-spacing: 4px;
+}
+
+footer nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+footer nav ul li a {
+    color: #999999;
+    font-size: 0.85rem;
+    padding: 0;
+}
+
+footer nav ul li a:hover {
+    color: #d61d23;
+    background-color: transparent;
+}
+
+#redes {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+#redes li a {
+    padding: 0;
+}
+
+#redes li a:hover {
+    background-color: transparent;
+}
+
+#redes li a img {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    opacity: 0.7;
+}
+
+#redes li a:hover img {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+footer>p {
+    font-size: 0.7rem;
+    color: #555555;
+    text-align: center;
+}
+
+/* decorativos - comparten entre secciones */
+.deco {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.9;
+    z-index: 10;
+    max-width: none;
+}
+
+/* barro hero - comparte hero con sobre */
+#deco-hero {
+    bottom: -80px;
+    right: -100px;
+    left: auto;
+}
+
+
+
+/* barro obstaculos - comparte con video */
+#deco-obstaculos {
+    bottom: -90px;
+    right: -40px;
+    transform: rotate(25deg);
+}
+
+/* huellas - dentro de carreras, se asoma hacia contacto */
+#deco-contacto {
+    bottom: -90px;
+    right: -60px;
+    transform: rotate(268deg);
+}
+
+/* animacion */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ----------------------- TABLET ---------------- */
+@media screen and (min-width: 557px) {
+
+    /* header */
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 6px 12px;
+    }
+
+    #logo {
+        font-size: 1.1rem;
+        letter-spacing: 2px;
+    }
+
+    #logo img {
+        height: 32px;
+    }
+
+    #hamburguesa {
+        display: none;
+    }
+
+    #barra {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+
+    #barra li a {
+        font-size: 0.7rem;
+        padding: 0.5rem 0.4rem;
+        letter-spacing: 1px;
+    }
+
+    /* secciones */
+    section {
+        padding: 50px 30px;
+    }
+
+    /* hero */
+    #hero {
+        padding: 80px 30px 80px 30px;
+    }
+
+    #hero h2 {
+        font-size: 4.5rem;
+    }
+
+    /* sobre */
+    #sobre {
+        padding: 60px 30px;
+    }
+
+    /* pastillas 2x2 */
+    #numeros {
+        padding: 60px 30px;
+        background: linear-gradient(rgba(13, 13, 13, 0.25), rgba(13, 13, 13, 0.25)), url(imgs/deco-huellas.png) center / 800px no-repeat;
+    }
+
+    #numeros ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 14px;
+        justify-content: center;
+    }
+
+    #numeros ul li {
+        width: 46%;
+    }
+
+    #numeros ul li img {
+        width: 45px;
+        height: 45px;
+    }
+
+    /* carrusel: 2 cards */
+    #carrusel-contenedor article {
+        min-width: 48%;
+    }
+
+    /* video */
+    #video {
+        padding: 60px 30px;
+    }
+
+    #video-contenedor {
+        max-width: 450px;
+        padding-bottom: 250px;
+    }
+
+    /* carreras: grilla 2x2 */
+    #carreras {
+        padding: 50px 30px;
+        background: linear-gradient(rgba(245, 245, 245, 0.25), rgba(245, 245, 245, 0.25)), url(imgs/deco-barro-02.png) center bottom / 900px no-repeat;
+        background-color: #f5f5f5;
+    }
+
+    #carreras ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        border-left: none;
+        padding-left: 0;
+    }
+
+    #carreras ul li {
+        width: 47%;
+    }
+
+    #carreras ul li::before {
+        display: none;
+    }
+
+    /* contacto */
+    #contacto {
+        padding: 50px 30px;
+    }
+
+    /* footer */
+    footer {
+        padding: 24px 30px;
+    }
+
+    footer nav ul {
+        flex-direction: row;
+        gap: 16px;
+    }
+
+    #redes li a img {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* decos tablet */
+    #deco-hero {
+        right: -120px;
+        bottom: -100px;
+    }
+
+    #deco-obstaculos {
+        right: -180px;
+        bottom: -150px;
+    }
+
+    #deco-contacto {
+        bottom: -90px;
+        right: -60px;
+    }
+}
+
+/* ----------------- PC -------------------- */
+@media screen and (min-width: 991px) {
+
+    /* header */
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 8px 30px;
+    }
+
+    #logo {
+        padding: 0 0.5rem;
+        font-size: 1.6rem;
+        letter-spacing: 3px;
+    }
+
+    #logo img {
+        height: 36px;
+    }
+
+    nav {
+        flex: 1;
+    }
+
+    #barra {
+        justify-content: flex-end;
+        gap: 0.8rem;
+    }
+
+    #barra li a {
+        font-size: 1.35rem;
+        padding: 0.6rem;
+    }
+
+    /* secciones */
+    section {
+        padding: 60px 50px;
+    }
+
+    /* hero: texto izquierda, imagen derecha */
+    #hero {
+        flex-direction: row-reverse;
+        text-align: left;
+        padding: 100px 50px 60px 50px;
+        gap: 20px;
+        align-items: center;
+    }
+
+    #hero figure {
+        flex: 1;
+    }
+
+    #hero div {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #hero h2 {
+        font-size: 6.2rem;
+        text-align: center;
+        line-height: 1;
+    }
+
+    #hero p {
+        text-align: left;
+    }
+
+    #hero a {
+        align-self: center;
+    }
+
+    /* sobre: titulo arriba centrado, imagen y texto lado a lado */
+    #sobre {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 2rem;
+        padding: 70px 150px;
+    }
+
+    #sobre h2 {
+        width: 100%;
+        text-align: left;
+    }
+
+    #sobre figure {
+        flex: 1;
+        min-width: 0;
+    }
+
+    #sobre div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    /* pastillas 4 en fila */
+    #numeros {
+        padding: 70px 50px;
+        background: linear-gradient(rgba(13, 13, 13, 0.25), rgba(13, 13, 13, 0.25)), url(imgs/deco-huellas.png) center / 1100px no-repeat;
+    }
+
+    #numeros ul {
+        flex-wrap: nowrap;
+        gap: 16px;
+    }
+
+    #numeros ul li {
+        width: 23%;
+    }
+
+    #numeros ul li img {
+        width: 50px;
+        height: 50px;
+    }
+
+    #numeros ul li strong {
+        font-size: 2.5rem;
+    }
+
+    /* carrusel: 5 visibles, ocultar puntitos */
+    #obstaculos {
+        padding: 70px 50px;
+    }
+
+    #carrusel-contenedor {
+        gap: 14px;
+    }
+
+    #carrusel-contenedor article {
+        min-width: 18%;
+    }
+
+    #carrusel-indicadores {
+        display: none;
+    }
+
+    /* video */
+    #video {
+        padding: 70px 150px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 30px;
+    }
+
+    #video h2 {
+        font-size: 3.1rem;
+        text-align: center;
+        flex: 1;
+    }
+
+    #video-contenedor {
+        max-width: 900px;
+        padding-bottom: 680px;
+        flex: 1;
+    }
+
+    /* carreras: 4 en fila */
+    #carreras {
+        padding: 100px 50px;
+        background: linear-gradient(rgba(245, 245, 245, 0.25), rgba(245, 245, 245, 0.25)), url(imgs/deco-barro-02.png) center bottom / 1000px no-repeat;
+        background-color: #f5f5f5;
+    }
+
+    #carreras ul {
+        gap: 16px;
+    }
+
+    #carreras ul li {
+        width: 23%;
+    }
+
+    /* contacto */
+    #contacto {
+        padding: 60px 50px;
+    }
+
+    #contacto h2 {
+        font-size: 6rem;
+        margin-bottom: 0;
+    }
+
+    /* footer en fila */
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+    }
+
+    footer nav ul {
+        flex-direction: row;
+        gap: 24px;
+    }
+
+    #redes li a img {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* decos desktop - mas grandes */
+    #deco-hero {
+        left: -400px;
+        bottom: -820px;
+    }
+
+    #deco-obstaculos {
+        left: -240px;
+        bottom: -350px;
+    }
+
+    #deco-contacto {
+        bottom: -170px;
+        right: -100px;
+    }
+}
