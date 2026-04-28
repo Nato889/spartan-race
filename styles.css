@@ -43,7 +43,7 @@ section h2 {
     font-size: 3.1rem;
     color: #ffffff;
     text-align: center;
-    margin-bottom: 4px;
+    margin-bottom: 18px;
     letter-spacing: 3px;
     text-transform: uppercase;
     line-height: 1;
@@ -200,7 +200,7 @@ nav ul li a:hover {
 }
 
 #hero p {
-    font-size: 0.95rem;
+    font-size: 1.3rem;
     color: #b0b0b0;
     padding: 8px 0;
     text-align: center;
@@ -306,16 +306,17 @@ nav ul li a:hover {
 
 #numeros ul li p {
     padding: 2px 0;
-    font-size: 0.9rem;
-    text-transform: uppercase;
+    font-size: 0.8rem;
+    text-transform: none;
     font-weight: bold;
     text-align: center;
 }
 
 #numeros ul li p:last-child {
-    font-size: 0.8rem;
+    font-size: 0.95rem;
     color: #999999;
     padding-top: 4px;
+    display: none;
 }
 
 /* franja roja entre numeros y obstaculos */
@@ -419,6 +420,32 @@ nav ul li a:hover {
 #video {
     background-color: #0d0d0d;
     text-align: center;
+}
+
+#video p {
+    color: #cccccc;
+    text-align: center;
+}
+
+#video a {
+    display: inline-block;
+    background-color: #d61d23;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 16px;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+#video a:hover {
+    background-color: #a11f24;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(214, 29, 35, 0.4);
 }
 
 #video-contenedor {
@@ -574,7 +601,7 @@ nav ul li a:hover {
 #contacto p {
     color: #ffffff;
     text-align: center;
-    font-size: 0.95rem;
+    font-size: 1.1rem;
 }
 
 #contacto a {
@@ -865,6 +892,10 @@ footer>p {
         padding-bottom: 250px;
     }
 
+    #video div:first-child {
+        text-align: center;
+    }
+
     /* carreras: grilla 2x2 */
     #carreras {
         padding: 50px 30px;
@@ -949,6 +980,11 @@ footer>p {
         flex: 1;
     }
 
+    p {
+        font-size: 1.1rem;
+        line-height: 1.7rem;
+    }
+
     #barra {
         justify-content: flex-end;
         gap: 0.8rem;
@@ -1025,7 +1061,7 @@ footer>p {
 
     /* pastillas 4 en fila */
     #numeros {
-        padding: 70px 50px;
+        padding: 150px 50px;
         background: linear-gradient(rgba(13, 13, 13, 0.25), rgba(13, 13, 13, 0.25)), url(imgs/deco-huellas.png) center / 1100px no-repeat;
     }
 
@@ -1035,7 +1071,16 @@ footer>p {
     }
 
     #numeros ul li {
-        width: 23%;
+        width: 17%;
+        padding: 80px 20px;
+    }
+
+    #numeros ul li p {
+        padding: 2px 0;
+        font-size: 1.28rem;
+        text-transform: none;
+        font-weight: bold;
+        text-align: center;
     }
 
     #numeros ul li img {
@@ -1047,9 +1092,14 @@ footer>p {
         font-size: 2.5rem;
     }
 
+
+    #numeros ul li p:last-child {
+        display: block;
+    }
+
     /* carrusel: 5 visibles, ocultar puntitos */
     #obstaculos {
-        padding: 70px 50px;
+        padding: 150px 50px;
     }
 
     #carrusel-contenedor {
@@ -1073,10 +1123,17 @@ footer>p {
         gap: 30px;
     }
 
+    #video div:first-child {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
     #video h2 {
         font-size: 3.1rem;
         text-align: center;
-        flex: 1;
     }
 
     #video-contenedor {
@@ -1084,6 +1141,28 @@ footer>p {
         padding-bottom: 680px;
         flex: 1;
     }
+
+    #video a {
+        display: inline-block;
+        background-color: #d61d23;
+        color: #ffffff;
+        text-decoration: none;
+        padding: 10px 24px;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin-top: 16px;
+        transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    #video a:hover {
+        background-color: #a11f24;
+        transform: scale(1.08);
+        box-shadow: 0 4px 12px rgba(214, 29, 35, 0.4);
+    }
+
 
     /* carreras: 4 en fila */
     #carreras {
@@ -1098,6 +1177,7 @@ footer>p {
 
     #carreras ul li {
         width: 23%;
+        padding: 80px;
     }
 
     /* contacto */
