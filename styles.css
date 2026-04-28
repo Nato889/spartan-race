@@ -369,11 +369,13 @@ nav ul li a:hover {
 
 #carrusel-contenedor article figure {
     overflow: hidden;
+    height: 220px;
 }
 
 #carrusel-contenedor article img {
     object-fit: cover;
     width: 100%;
+    height: 100%;
     transition: transform 0.4s ease;
 }
 
@@ -882,6 +884,10 @@ footer>p {
         min-width: 48%;
     }
 
+    #carrusel-contenedor article figure {
+        height: 200px;
+    }
+
     /* video */
     #video {
         padding: 60px 30px;
@@ -1108,6 +1114,10 @@ footer>p {
 
     #carrusel-contenedor article {
         min-width: 18%;
+    }
+
+    #carrusel-contenedor article figure {
+        height: 180px;
     }
 
     #carrusel-indicadores {
